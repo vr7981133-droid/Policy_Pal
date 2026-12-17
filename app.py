@@ -16,6 +16,38 @@ st.set_page_config(
     page_icon="📘",
     layout="wide"
 )
+st.markdown("""
+<style>
+.block-container {
+    padding: 1rem;
+    max-width: 100%;
+}
+
+h1 {
+    font-size: clamp(1.6rem, 5vw, 2.5rem);
+}
+
+.stButton button {
+    width: 100%;
+    min-height: 45px;
+}
+
+.stTextInput input,
+.stTextArea textarea {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 0.8rem;
+    }
+
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap;
+    }
+}
+</style>
+""", unsafe_allow_html=True)
 
 
 # ==================================================
