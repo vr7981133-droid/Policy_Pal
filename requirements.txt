@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+pdfplumber
+sentence-transformers
+scikit-learn
+numpy
+pandas
+requests
+rank-bm25
